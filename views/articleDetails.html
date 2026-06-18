@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produktdetails - MiniShop</title>
+
+    <link rel="stylesheet" href="/css/product.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            MiniShop
+        </div>
+
+        <div class="nav-actions">
+
+            <a href="/minishop" class="nav-btn">
+                Shop
+            </a>
+
+            <a href="/cart" class="nav-btn">
+                Warenkorb
+            </a>
+
+            <a href="/auth/logout" class="nav-btn logout-btn">
+                Logout
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Produktdetails -->
+
+    <main class="product-container">
+
+        <div class="product-card">
+
+            <div class="image-section">
+
+                <img
+                    id="productImage"
+                    src="/images/no-image.png"
+                    alt="Produktbild">
+
+            </div>
+
+            <div class="details-section">
+
+                <h1 id="productName">
+                    Produktname
+                </h1>
+
+                <div
+                    id="productCategory"
+                    class="product-category">
+
+                    Kategorie
+
+                </div>
+
+                <div
+                    id="productPrice"
+                    class="product-price">
+
+                    0.00 €
+
+                </div>
+
+                <div
+                    id="productStock"
+                    class="product-stock">
+
+                    Bestand: 0
+
+                </div>
+
+                <div
+                    id="productDescription"
+                    class="product-description">
+
+                    Produktbeschreibung
+
+                </div>
+
+                <div class="button-group">
+
+                    <button
+                        id="addToCartBtn"
+                        class="primary-btn">
+
+                        In den Warenkorb
+
+                    </button>
+
+                    <a
+                        href="/cart"
+                        class="secondary-btn">
+
+                        Zum Warenkorb
+
+                    </a>
+
+                    <a
+                        href="/minishop"
+                        class="secondary-btn">
+
+                        Zurück zum Shop
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="/js/product.js"></script>
+
+</body>
+
+</html>

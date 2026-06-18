@@ -1,0 +1,297 @@
+/* =====================================
+   Reset
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* =====================================
+   Navigation
+===================================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 30px;
+
+    background-color: #0a2e57;
+    color: white;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.nav-btn {
+    text-decoration: none;
+
+    background-color: white;
+    color: #0a2e57;
+
+    padding: 10px 18px;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.nav-btn:hover {
+    background-color: #e3f2fd;
+}
+
+.logout-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+.logout-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* =====================================
+   Warenkorb
+===================================== */
+
+.cart-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.cart-container h1 {
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   Artikel
+===================================== */
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background-color: white;
+
+    padding: 20px;
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cart-image {
+    width: 120px;
+    height: 120px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+.cart-info {
+    flex: 1;
+}
+
+.cart-name {
+    font-size: 20px;
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+.cart-price {
+    color: #0a2e57;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* =====================================
+   Menge
+===================================== */
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-btn {
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #0a2e57;
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 18px;
+}
+
+.quantity-btn:hover {
+    background-color: #0a2e57;
+}
+
+.quantity-value {
+    min-width: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* =====================================
+   Löschen
+===================================== */
+
+.delete-btn {
+    border: none;
+
+    background-color: #f44336;
+    color: white;
+
+    padding: 10px 15px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* =====================================
+   Zusammenfassung
+===================================== */
+
+.cart-summary {
+    margin-top: 30px;
+
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cart-summary h2 {
+    color: #0a2e57;
+}
+
+/* =====================================
+   Aktionen
+===================================== */
+
+.cart-actions {
+    margin-top: 25px;
+
+    display: flex;
+    gap: 15px;
+}
+
+.primary-btn {
+    text-decoration: none;
+
+    background-color:#0a2e57;
+    color: white;
+
+    padding: 12px 20px;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+}
+
+.primary-btn:hover {
+    background-color: #0a2e57;
+}
+
+.secondary-btn {
+    text-decoration: none;
+
+    background-color: #eeeeee;
+    color: #333;
+
+    padding: 12px 20px;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+}
+
+.secondary-btn:hover {
+    background-color: #dcdcdc;
+}
+
+/* =====================================
+   Leerer Warenkorb
+===================================== */
+
+.empty-cart {
+    background-color: white;
+
+    padding: 40px;
+
+    text-align: center;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.empty-cart p {
+    font-size: 18px;
+    color: #666;
+}
+
+/* =====================================
+   Responsive
+===================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cart-actions {
+        flex-direction: column;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        text-align: center;
+    }
+}

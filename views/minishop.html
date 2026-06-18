@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniShop</title>
+
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            MiniShop
+        </div>
+
+        <div class="nav-actions">
+
+            <a href="/cart" class="nav-btn">
+                Warenkorb
+            </a>
+
+            <a href="/auth/logout" class="nav-btn logout-btn">
+                Logout
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Suchbereich -->
+
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Produkt suchen...">
+
+        <select id="categoryFilter">
+
+            <option value="">
+                Alle Kategorien
+            </option>
+
+            <option value="Laptops">
+                Laptops
+            </option>
+
+            <option value="Smartphones">
+                Smartphones
+            </option>
+
+            <option value="Monitore">
+                Monitore
+            </option>
+
+            <option value="Tastaturen">
+                Tastaturen
+            </option>
+
+            <option value="Mäuse">
+                Mäuse
+            </option>
+
+        </select>
+
+        <button id="searchButton">
+            Suchen
+        </button>
+
+    </section>
+
+    <!-- Produkte -->
+
+    <main>
+
+        <div
+            id="productContainer"
+            class="product-grid">
+
+            <!-- Produkte werden durch JS eingefügt -->
+
+        </div>
+
+    </main>
+
+    <script src="/js/main.js"></script>
+
+</body>
+
+</html>

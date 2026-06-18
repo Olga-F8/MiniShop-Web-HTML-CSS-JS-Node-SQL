@@ -1,0 +1,415 @@
+/*
+|--------------------------------------------------------------------------
+| Reset
+|--------------------------------------------------------------------------
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Navigation
+|--------------------------------------------------------------------------
+*/
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 30px;
+
+    background-color:  #0a2e57;
+    color: white;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar h1 {
+    font-size: 28px;
+}
+
+.navbar div {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    text-decoration: none;
+    background-color: white;
+    color: #0a2e57;
+
+    padding: 10px 16px;
+
+    border-radius: 6px;
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: #e3f2fd;
+}
+
+.logout-btn {
+    background-color: #e53935;
+    color: white;
+}
+
+.logout-btn:hover {
+    background-color: #c62828;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Dashboard Layout
+|--------------------------------------------------------------------------
+*/
+
+.dashboard {
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 30px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Form Section
+|--------------------------------------------------------------------------
+*/
+
+.product-form-section {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+    height: fit-content;
+}
+
+.product-form-section h2 {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    font-size: 15px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color:  #0a2e57;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.save-btn {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color:  #0a2e57;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.save-btn:hover {
+    background-color: #1565c0;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Produktliste
+|--------------------------------------------------------------------------
+*/
+
+.products-section {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.products-section h2 {
+    margin-bottom: 20px;
+}
+
+#productsContainer {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(280px, 1fr)
+    );
+    gap: 20px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Produktkarte
+|--------------------------------------------------------------------------
+*/
+
+.product-card {
+    background: white;
+
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    transition: 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.product-image {
+    width: 100%;
+    height: 220px;
+
+    object-fit: contain;
+
+    background-color: white;
+
+    padding: 10px;
+
+    border-bottom: 1px solid #eee;
+}
+
+.product-content {
+    padding: 15px;
+}
+
+.product-title {
+    font-size: 18px;
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+.product-description {
+    color: #666;
+
+    margin-bottom: 12px;
+
+    min-height: 60px;
+}
+
+.product-price {
+    font-size: 20px;
+    font-weight: bold;
+
+    color: #0a2e57;
+
+    margin-bottom: 10px;
+}
+
+.product-stock {
+    margin-bottom: 15px;
+}
+
+.stock-ok {
+    color: green;
+    font-weight: bold;
+}
+
+.stock-low {
+    color: orange;
+    font-weight: bold;
+}
+
+.stock-empty {
+    color: red;
+    font-weight: bold;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Aktionen
+|--------------------------------------------------------------------------
+*/
+
+.card-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+    flex: 1;
+
+    padding: 10px;
+
+    border: none;
+    border-radius: 6px;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+.edit-btn {
+    background-color: #0a2e57;
+}
+
+.edit-btn:hover {
+    background-color: #1565c0;
+}
+
+.delete-btn {
+    background-color: #e53935;
+}
+
+.delete-btn:hover {
+    background-color: #c62828;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Modal
+|--------------------------------------------------------------------------
+*/
+
+.modal {
+    display: none;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.5);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.modal-content {
+    width: 90%;
+    max-width: 650px;
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+}
+
+.cancel-btn {
+    width: 100%;
+
+    margin-top: 10px;
+
+    padding: 14px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #757575;
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+.cancel-btn:hover {
+    background-color: #616161;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Responsive
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 1000px) {
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}

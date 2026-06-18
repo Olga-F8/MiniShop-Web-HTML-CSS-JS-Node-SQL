@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniShop - Warenkorb</title>
+
+    <link rel="stylesheet" href="/css/cart.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            MiniShop
+        </div>
+
+        <div class="nav-actions">
+
+            <a href="/minishop" class="nav-btn">
+                Shop
+            </a>
+
+            <a href="/auth/logout" class="nav-btn logout-btn">
+                Logout
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Warenkorb -->
+
+    <main class="cart-container">
+
+        <h1>Warenkorb</h1>
+
+        <div id="cartItems">
+
+            <!-- Artikel werden per JavaScript eingefügt -->
+
+        </div>
+
+        <div class="cart-summary">
+
+            <h2>
+                Gesamtpreis:
+                <span id="totalPrice">
+                    0.00 €
+                </span>
+            </h2>
+
+        </div>
+
+        <div class="cart-actions">
+
+            <a
+                href="/minishop"
+                class="secondary-btn">
+
+                Weiter einkaufen
+
+            </a>
+
+            <a
+                href="/order"
+                class="primary-btn">
+
+                Bestellung abschließen
+
+            </a>
+
+        </div>
+
+    </main>
+
+    <script src="/js/cart.js"></script>
+
+</body>
+
+</html>
